@@ -1,0 +1,1 @@
+alias uname='echo "Linux $(hostname) 6.8.2-rt11-custom #1 SMP PREEMPT_RT $(date --date="14 days ago" "+%a %b %d %H:%M:%S %Z %Y") x86_64 GNU/Linux"'
